@@ -9,7 +9,7 @@ I developed this in VSCode using Claude code to help. My approach was to guide C
 
 ## Further Development
 
-I have been working on this to be reusable by other people by including a pipeline for real data, along with pydantic to have data schema incorporated. In progress!
+I have been working on this to be reusable by other people by including a pipeline for real data, along with pydantic to have data schema incorporated. I would need to test the model from here.
 
 
 # The remainder of this is README is written by Claude.
