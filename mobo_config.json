@@ -1,0 +1,12 @@
+{
+  "polymers": ["PLGA", "PCL", "PEG-PCL"],
+  "concentrations": [1.0, 2.5, 5.0, 7.5, 10.0, 15.0, 20.0, 25.0],
+  "stirrer_rpm": {"min": 200, "max": 1500},
+  "flow_ml_min": {"min": 0.1, "max": 5.0},
+  "objectives": {
+    "size_nm": {"direction": "minimise", "ref": 600},
+    "ee_pct": {"direction": "maximise", "ref": 20}
+  },
+  "batch_size": 10,
+  "seed": 0
+}

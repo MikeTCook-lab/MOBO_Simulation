@@ -1,0 +1,10 @@
+# Real lab data - keep out of the repository
+results.csv
+suggestions.csv
+
+# Python / Jupyter clutter
+__pycache__/
+.ipynb_checkpoints/
+
+# Archives
+*.zip

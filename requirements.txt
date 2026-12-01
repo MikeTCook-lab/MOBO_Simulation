@@ -1,0 +1,6 @@
+botorch
+pandas
+matplotlib
+scikit-learn
+umap-learn
+pydantic
