@@ -1,20 +1,8 @@
 # MOBO for nanoprecipitation formulations
 
-Multi-objective Bayesian optimisation (MOBO) with [BoTorch](https://botorch.org) to find polymer nanoparticle formulations that balance small particle size against high encapsulation efficiency (EE). 
+Multi-objective Bayesian optimisation (MOBO) with [BoTorch](https://botorch.org) to find polymer nanoparticle formulations that balance small particle size against high encapsulation efficiency (EE). This is a common task in nanoscience research, as both endpoints are critical to the quality of a medicinal product. Design-of-Experiments approaches have been used, including by my group ([here](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0222858) and [here](https://onlinelibrary.wiley.com/doi/full/10.1002/mame.202500274)), but Bayesian optimisation is a preferred approach for large experimental spaces and autonomous discovery.
 
-# FROM MIKE 👨‍🦲
-## Initial project
-
-I developed this in VSCode using Claude code to help. My approach was to guide Claude through the steps that I understood were required to develop a simulation of Multi-Objective Bayesian Optimisation using BOTorch. In brief, I asked Claude to develop a simulated dataset with a few rules. I decided the parameters for the simulated experiment, defined in the design space below, and asked Claude to make the effect of the input parameters on the endpoint outputs (EE and particle size) either monotonic or peaked. I then asked it to add interactions between the components. I defined the experiment based on experience of this particular problem of nanoprecipitation to form polymer particles. Using this simulated dataset, I have then developed code for a UMAP projection (the UMAP is a bit funky, I need to look at the parameters again). I then ran a k-means cluster to define some starting conditions and plot the data over the UMAP. I then ran the simulated campaign using MOBO. The results are included as plots of the best materials with each loop, but also has scatter plots to show the Pareto front and points over a UMAP projection that I find reassures me that the model has balanced exploration and exploitation suitably. This data is shown in a notebook [here](https://github.com/MikeTCook-lab/MOBO_Simulation/blob/main/Simulated_MOBO_Nanoprecipitation.ipynb). 
-
-## Further Development
-
-I have been working on this to be reusable by other people by including a pipeline for real data, along with pydantic to have data schema incorporated. I would need to test the model from here.
-
-
-# The remainder of this is README is written by Claude.
-
-The design space is:
+The design space in this problem is:
 
 | Input | Values |
 |---|---|
